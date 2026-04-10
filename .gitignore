@@ -1,0 +1,17 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+*.code-workspace
+
+# Temp
+*.tmp
+*.log
+
+# Word / Office docs (not part of the web app)
+*.docx
+*.xlsx
+*.pptx
